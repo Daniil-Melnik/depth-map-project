@@ -2,4 +2,4 @@
 <p>
 Собрать контейнер Docker: <code>docker build -t depth-map-project .</code>
 <p>
-Выполнить создание карты глубины с через docker-контейнер : docker run --rm -v "%cd%/examples:/app/examples" -v "%cd%/weights:/app/weights" depth-map-project
+Выполнить создание карты глубины с через docker-контейнер : <code>docker run --rm -v "%cd%/examples:/app/examples" -v "%cd%/weights:/app/weights" depth-map-project</code>
